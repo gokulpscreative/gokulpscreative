@@ -20,8 +20,10 @@ I lead brand and content strategy across a multi-brand portfolio, with clients i
 [See all work →](https://www.gokulps.com/work)
 
 ## What I build on the side
-I like mixing creativity with tech: games, websites, and AI-powered workflows (n8n) that make content work faster.
+I like mixing creativity with tech: games, websites, and AI-powered workflows that make content work faster.
 
+- **[AI Conversion Copy & Content Ideas Workflow](https://github.com/gokulpscreative/n8n-conversion-copy-content-workflow)**: an n8n automation that turns a brand brief into messaging strategy and social content ideas using Gemini.
+- 
 ## Let's connect
 - Portfolio: [gokulps.com](https://www.gokulps.com)
 - LinkedIn: [linkedin.com/in/gokulpscreativestrategist](https://www.linkedin.com/in/gokulpscreativestrategist)
